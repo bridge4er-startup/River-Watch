@@ -4,8 +4,8 @@
     "pollMinutes": 10,
     "apiBase": ""
   },
-  "lastPoll": "2026-12-29T04:27:21.628Z",
-  "pollError": null,
+  "lastPoll": "2026-12-29T12:59:05.292Z",
+  "pollError": "Thulo Bheri at Rimna: connect EHOSTUNREACH 202.45.147.174:443; Sano Bheri at Simlighat: connect EHOSTUNREACH 202.45.147.174:443; Saru Gad at Jajarkot: connect EHOSTUNREACH 202.45.147.174:443",
   "stations": {
     "265": {
       "dhmId": 145,
