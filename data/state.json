@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-31T10:43:57.369Z",
+  "lastPoll": "2026-12-31T18:16:23.027Z",
   "pollError": null,
   "stations": {
     "265": {
@@ -22,7 +22,7 @@
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2026-12-31T10:43:56.103Z",
+      "fetchedAt": "2026-12-31T18:16:21.212Z",
       "alertLevel": "unknown"
     },
     "267": {
@@ -45,7 +45,7 @@
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2026-12-31T10:43:56.731Z",
+      "fetchedAt": "2026-12-31T18:16:21.896Z",
       "alertLevel": "unknown"
     },
     "268": {
@@ -55,20 +55,22 @@
       "seriesId": 21342,
       "warningLevel": 4.1,
       "dangerLevel": null,
-      "basin": "",
-      "district": "",
-      "description": "",
+      "basin": "Karnali",
+      "district": "Jajarkot",
+      "latitude": 28.640678,
+      "longitude": 82.030897,
+      "description": "HS with CDCP and RTS-RLS",
       "sourceUrl": "https://dhm.gov.np/hydrology/hms-Single/4791",
       "latest": {
         "datetime": null,
         "value": null,
-        "status": "UNKNOWN",
+        "status": "BELOW WARNING LEVEL",
         "trend": "",
-        "dhmWarningLevel": null,
+        "dhmWarningLevel": 4.1,
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2026-12-31T10:43:57.369Z",
+      "fetchedAt": "2026-12-31T18:16:23.027Z",
       "alertLevel": "unknown"
     }
   },
