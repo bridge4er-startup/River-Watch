@@ -4,7 +4,7 @@
     "pollMinutes": 10,
     "apiBase": ""
   },
-  "lastPoll": "2026-12-30T22:30:31.598Z",
+  "lastPoll": "2026-12-31T03:04:19.855Z",
   "pollError": "Thulo Bheri at Rimna: connect ECONNREFUSED 202.45.147.174:443; Sano Bheri at Simlighat: connect ECONNREFUSED 202.45.147.174:443; Saru Gad at Jajarkot: connect ECONNREFUSED 202.45.147.174:443",
   "stations": {
     "265": {
