@@ -4,7 +4,7 @@
     "pollMinutes": 10,
     "apiBase": ""
   },
-  "lastPoll": "2027-01-01T12:47:52.388Z",
+  "lastPoll": "2027-01-01T20:35:14.916Z",
   "pollError": null,
   "stations": {
     "265": {
@@ -14,23 +14,21 @@
       "seriesId": 2059,
       "warningLevel": 5.6,
       "dangerLevel": 6.2,
-      "basin": "Karnali",
-      "district": "Rukum (West)",
-      "latitude": 28.683,
-      "longitude": 82.2666,
-      "description": "Hydrological station with Bubbler",
+      "basin": "",
+      "district": "",
+      "description": "",
       "sourceUrl": "https://dhm.gov.np/hydrology/hms-Single/145",
       "latest": {
-        "datetime": "2027-01-01T12:25:00+00:00",
-        "value": 1.88800048828,
-        "status": "BELOW WARNING LEVEL",
-        "trend": "STEADY",
-        "dhmWarningLevel": 5.6,
-        "dhmDangerLevel": 6.2
+        "datetime": null,
+        "value": null,
+        "status": "UNKNOWN",
+        "trend": "",
+        "dhmWarningLevel": null,
+        "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2027-01-01T12:47:50.312Z",
-      "alertLevel": "normal"
+      "fetchedAt": "2027-01-01T20:35:13.719Z",
+      "alertLevel": "unknown"
     },
     "267": {
       "dhmId": 162,
@@ -52,7 +50,7 @@
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2027-01-01T12:47:50.983Z",
+      "fetchedAt": "2027-01-01T20:35:14.332Z",
       "alertLevel": "unknown"
     },
     "268": {
@@ -62,22 +60,20 @@
       "seriesId": 21342,
       "warningLevel": 4.1,
       "dangerLevel": null,
-      "basin": "Karnali",
-      "district": "Jajarkot",
-      "latitude": 28.640678,
-      "longitude": 82.030897,
-      "description": "HS with CDCP and RTS-RLS",
+      "basin": "",
+      "district": "",
+      "description": "",
       "sourceUrl": "https://dhm.gov.np/hydrology/hms-Single/4791",
       "latest": {
         "datetime": null,
         "value": null,
-        "status": "BELOW WARNING LEVEL",
+        "status": "UNKNOWN",
         "trend": "",
-        "dhmWarningLevel": 4.1,
+        "dhmWarningLevel": null,
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2027-01-01T12:47:52.388Z",
+      "fetchedAt": "2027-01-01T20:35:14.916Z",
       "alertLevel": "unknown"
     }
   },
