@@ -4,7 +4,7 @@
     "pollMinutes": 10,
     "apiBase": ""
   },
-  "lastPoll": "2027-01-01T20:35:14.916Z",
+  "lastPoll": "2027-01-02T01:40:06.635Z",
   "pollError": null,
   "stations": {
     "265": {
@@ -27,7 +27,7 @@
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2027-01-01T20:35:13.719Z",
+      "fetchedAt": "2027-01-02T01:40:05.420Z",
       "alertLevel": "unknown"
     },
     "267": {
@@ -50,7 +50,7 @@
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2027-01-01T20:35:14.332Z",
+      "fetchedAt": "2027-01-02T01:40:06.029Z",
       "alertLevel": "unknown"
     },
     "268": {
@@ -73,7 +73,7 @@
         "dhmDangerLevel": null
       },
       "history": [],
-      "fetchedAt": "2027-01-01T20:35:14.916Z",
+      "fetchedAt": "2027-01-02T01:40:06.635Z",
       "alertLevel": "unknown"
     }
   },
