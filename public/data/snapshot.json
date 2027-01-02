@@ -4,8 +4,8 @@
     "pollMinutes": 10,
     "apiBase": ""
   },
-  "lastPoll": "2027-01-02T01:40:06.635Z",
-  "pollError": null,
+  "lastPoll": "2027-01-02T08:32:34.838Z",
+  "pollError": "Thulo Bheri at Rimna: HTTP 404 from https://dhm.gov.np/hydrology/hms-Single/145; Sano Bheri at Simlighat: HTTP 404 from https://dhm.gov.np/hydrology/hms-Single/162; Saru Gad at Jajarkot: HTTP 404 from https://dhm.gov.np/hydrology/hms-Single/4791",
   "stations": {
     "265": {
       "dhmId": 145,
